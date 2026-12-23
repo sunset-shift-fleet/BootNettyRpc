@@ -30,9 +30,10 @@
         <lombok.version>1.16.18</lombok.version>
         <log4j.version>2.9.1</log4j.version>
         <spring.version>4.2.7.RELEASE</spring.version>
-        <spring-boot.version>1.5.3.RELEASE</spring-boot.version>
+        <spring-boot.version>2.3.12.RELEASE</spring-boot.version>
         <spring-cloud.eureka.version>1.4.3.RELEASE</spring-cloud.eureka.version>
-        <spring-cloud.version>Dalston.RELEASE</spring-cloud.version>
+        <spring-cloud.version>Hoxton.SR12</spring-cloud.version>
+        <spring-framework.version>5.3.39</spring-framework.version>
         <httpclient.version>4.5.2</httpclient.version>
         <httpasyncclient.version>4.1.1</httpasyncclient.version>
         <netty.rpc.core>1.0.5</netty.rpc.core>
