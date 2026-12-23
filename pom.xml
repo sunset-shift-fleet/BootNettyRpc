@@ -17,22 +17,23 @@
     </modules>
     <properties>
         <encoding>UTF-8</encoding>
-        <maven.compiler.source>1.8</maven.compiler.source>
-        <maven.compiler.target>1.8</maven.compiler.target>
+        <maven.compiler.source>17</maven.compiler.source>
+        <maven.compiler.target>17</maven.compiler.target>
         <source>1.8</source>
         <target>1.8</target>
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
         <project.reporting.outputEncoding>UTF-8</project.reporting.outputEncoding>
-        <java.version>1.8</java.version>
+        <java.version>17</java.version>
         <netty.version>4.1.12.Final</netty.version>
         <fastjson.version>1.2.47</fastjson.version>
         <guava.version>20.0</guava.version>
         <lombok.version>1.16.18</lombok.version>
         <log4j.version>2.9.1</log4j.version>
         <spring.version>4.2.7.RELEASE</spring.version>
-        <spring-boot.version>1.5.3.RELEASE</spring-boot.version>
+        <spring-boot.version>2.3.12.RELEASE</spring-boot.version>
         <spring-cloud.eureka.version>1.4.3.RELEASE</spring-cloud.eureka.version>
-        <spring-cloud.version>Dalston.RELEASE</spring-cloud.version>
+        <spring-cloud.version>Hoxton.SR12</spring-cloud.version>
+        <spring-framework.version>5.3.39</spring-framework.version>
         <httpclient.version>4.5.2</httpclient.version>
         <httpasyncclient.version>4.1.1</httpasyncclient.version>
         <netty.rpc.core>1.0.5</netty.rpc.core>
