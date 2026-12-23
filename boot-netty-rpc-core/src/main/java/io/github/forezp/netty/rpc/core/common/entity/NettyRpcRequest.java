@@ -3,7 +3,6 @@ package io.github.forezp.netty.rpc.core.common.entity;
 
 import io.github.forezp.netty.rpc.core.util.SnowflakeIdWorker;
 
-import java.io.Serial;
 import java.io.Serializable;
 import java.util.Arrays;
 
@@ -16,7 +15,6 @@ import java.util.Arrays;
 
 public class NettyRpcRequest extends NettyRpcMessage implements Serializable {
 
-    @Serial
     private static final long serialVersionUID = 6395330487058794296L;
 
 

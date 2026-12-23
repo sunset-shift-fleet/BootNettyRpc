@@ -141,7 +141,9 @@ public class NettyRpcRegistrar implements ImportBeanDefinitionRegistrar, Resourc
             Set<BeanDefinition> candidateComponents = scanner
                     .findCandidateComponents( basePackage );
             for (BeanDefinition candidateComponent : candidateComponents) {
-                if (candidateComponent instanceof AnnotatedBeanDefinition beanDefinition) {
+                if (candidateComponent instanceof AnnotatedBeanDefinition) {
+                    // verify annotated class is an interface
+                    AnnotatedBeanDefinition beanDefinition = (AnnotatedBeanDefinition) candidateComponent;
                     AnnotationMetadata annotationMetadata = beanDefinition.getMetadata();
                     Assert.isTrue( annotationMetadata.isInterface(),
                             "@RpcClient can only be specified on an interface" );

@@ -18,7 +18,8 @@ public abstract class AbstractRequestHandler extends NettyRpcDelegateImpl implem
     @Override
     public void beforeHandle(NettyRpcMessage nettyRpcMessage) {
 
-        if (nettyRpcMessage instanceof NettyRpcResponse response) {
+        if (nettyRpcMessage instanceof NettyRpcResponse) {
+            NettyRpcResponse response = (NettyRpcResponse) nettyRpcMessage;
             response.setStartHandleTime(System.currentTimeMillis());
         }
     }
@@ -26,7 +27,8 @@ public abstract class AbstractRequestHandler extends NettyRpcDelegateImpl implem
     @Override
     public void afterHandle(NettyRpcMessage nettyRpcMessage) {
 
-        if (nettyRpcMessage instanceof NettyRpcResponse response) {
+        if (nettyRpcMessage instanceof NettyRpcResponse) {
+            NettyRpcResponse response = (NettyRpcResponse) nettyRpcMessage;
             response.setEndHandleTime(System.currentTimeMillis());
         }
 

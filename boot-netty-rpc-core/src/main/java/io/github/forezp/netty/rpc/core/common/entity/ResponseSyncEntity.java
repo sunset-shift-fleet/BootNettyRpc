@@ -2,7 +2,6 @@ package io.github.forezp.netty.rpc.core.common.entity;
 
 
 
-import java.io.Serial;
 import java.io.Serializable;
 import java.util.concurrent.CyclicBarrier;
 
@@ -13,7 +12,6 @@ import java.util.concurrent.CyclicBarrier;
  * create 2018-05-21
  **/
 public class ResponseSyncEntity implements Serializable {
-    @Serial
     private static final long serialVersionUID = 5149083798031489971L;
 
     private Object result;

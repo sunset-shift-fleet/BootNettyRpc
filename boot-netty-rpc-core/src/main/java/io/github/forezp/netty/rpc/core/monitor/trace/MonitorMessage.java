@@ -1,6 +1,5 @@
 package io.github.forezp.netty.rpc.core.monitor.trace;
 
-import java.io.Serial;
 import java.io.Serializable;
 
 /**
@@ -11,7 +10,6 @@ import java.io.Serializable;
  **/
 public class MonitorMessage implements Serializable {
 
-    @Serial
     private static final long serialVersionUID = 6395330487058794296L;
     private String messageId;
     private Long startTime;

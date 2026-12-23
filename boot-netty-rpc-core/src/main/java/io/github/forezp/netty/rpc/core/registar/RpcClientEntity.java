@@ -1,6 +1,5 @@
 package io.github.forezp.netty.rpc.core.registar;
 
-import java.io.Serial;
 import java.io.Serializable;
 
 /**
@@ -11,7 +10,6 @@ import java.io.Serializable;
  **/
 public class RpcClientEntity extends RegistrarFactoryBean implements Serializable {
 
-    @Serial
     private static final long serialVersionUID = 5149083798031489971L;
     private String name;
     private boolean isSyn;
