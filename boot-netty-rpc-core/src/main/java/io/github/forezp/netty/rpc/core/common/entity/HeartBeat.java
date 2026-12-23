@@ -1,5 +1,6 @@
 package io.github.forezp.netty.rpc.core.common.entity;
 
+import java.io.Serial;
 import java.io.Serializable;
 
 /**
@@ -10,6 +11,7 @@ import java.io.Serializable;
  **/
 
 public class HeartBeat implements Serializable {
+    @Serial
     private static final long serialVersionUID = 7616648596751123394L;
 
     public String beat() {

@@ -3,6 +3,7 @@ package io.github.forezp.netty.rpc.core.common.dto;
 
 import io.github.forezp.netty.rpc.core.common.exception.ErrorCode;
 
+import java.io.Serial;
 import java.io.Serializable;
 
 /**
@@ -13,6 +14,7 @@ import java.io.Serializable;
  **/
 public class RespDTO<T> implements Serializable {
 
+    @Serial
     private static final long serialVersionUID = 6395330487058794296L;
 
     private int code;

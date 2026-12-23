@@ -20,7 +20,9 @@
     <properties>
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
         <project.reporting.outputEncoding>UTF-8</project.reporting.outputEncoding>
-        <java.version>1.8</java.version>
+        <java.version>17</java.version>
+        <!-- Spring 4.3 / Spring Boot 1.5 (spring-core repackaged cglib) calls ClassLoader.defineClass reflectively; needs java.lang opened on 17 -->
+        <argLine>--add-opens java.base/java.lang=ALL-UNNAMED --add-opens java.base/java.util=ALL-UNNAMED --add-opens java.base/java.lang.reflect=ALL-UNNAMED --add-opens java.base/java.text=ALL-UNNAMED --add-opens java.desktop/java.awt.font=ALL-UNNAMED</argLine>
         <spring-cloud.version>Dalston.RELEASE</spring-cloud.version>
         <netty.rpc.core>1.0.6</netty.rpc.core>
 

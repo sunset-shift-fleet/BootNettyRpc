@@ -26,8 +26,8 @@ public class RejectedPolicyWithReport implements RejectedExecutionHandler {
             LOG.error("Thread pool [{}] is exhausted, executor={}", threadName, executor.toString());
         }
 
-        if (runnable instanceof RejectedRunnable) {
-            ((RejectedRunnable) runnable).rejected(); // 交给用户来处理
+        if (runnable instanceof RejectedRunnable rejectedRunnable) {
+            rejectedRunnable.rejected(); // 交给用户来处理
         } else {
             if (!executor.isShutdown()) {
                 BlockingQueue<Runnable> queue = executor.getQueue();

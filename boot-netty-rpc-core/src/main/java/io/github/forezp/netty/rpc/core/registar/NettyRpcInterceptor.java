@@ -47,8 +47,7 @@ public class NettyRpcInterceptor implements MethodInterceptor {
             RequestInterceptor interceptor = (RequestInterceptor) NettyRpcApplication.getBean( "requestInterceptor" );
             if (request.isSyn()) {
                 Object object = interceptor.invokeSync( connectionEntity.getChannelFuture(), request );
-                if (object instanceof NettyRpcResponse) {
-                    NettyRpcResponse response = (NettyRpcResponse) object;
+                if (object instanceof NettyRpcResponse response) {
 
                     return response.getResult();
                 }
